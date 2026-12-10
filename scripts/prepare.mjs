@@ -1,0 +1,10 @@
+import { cp, mkdir, copyFile } from 'node:fs/promises';
+const root = new URL('../', import.meta.url);
+const target = new URL('../public/', import.meta.url);
+await mkdir(new URL('source/src/', target), { recursive: true });
+await cp(new URL('node_modules/@spelling-creator/spellophone/espeak-ng-data/', root), new URL('espeak-ng-data/', target), { recursive: true });
+for (const name of ['package.json', 'package-lock.json', 'tsconfig.json', 'index.html', 'README.md', 'LICENSE.md', 'LISCENCE.md']) await copyFile(new URL(name, root), new URL(`source/${name}`, target));
+for (const name of ['main.ts', 'audio.ts', 'engine.ts', 'dialogue.ts', 'retro.ts', 'engine.test.ts', 'audio.test.ts', 'retro.test.ts', 'style.css']) await copyFile(new URL(`src/${name}`, root), new URL(`source/src/${name}`, target));
+await mkdir(new URL('source/scripts/', target), { recursive: true });
+await copyFile(new URL('scripts/prepare.mjs', root), new URL('source/scripts/prepare.mjs', target));
+await copyFile(new URL('node_modules/@spelling-creator/spellophone/LICENSE', root), new URL('source/SPELLOPHONE-LICENSE.txt', target));

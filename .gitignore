@@ -1,0 +1,10 @@
+node_modules/
+dist/
+public/espeak-ng-data/
+public/source/
+.openai/
+.env
+.env.*
+coverage/
+*.log
+.DS_Store

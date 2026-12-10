@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000080" />
+    <meta name="description" content="A lovingly questionable computer doctor, ready to listen." />
+    <title>Dr. Sbaitso — The Doctor Is In</title>
+  </head>
+  <body>
+    <main class="desktop">
+      <div class="desktop-top" aria-hidden="true"><span>PERSONAL COMPUTER</span><span>APPLICATIONS / 01</span></div>
+      <section class="dos-window" aria-label="Dr. Sbaitso computer doctor">
+        <header class="window-bar">
+          <span class="window-title">◼ &nbsp;DR. SBAITSO</span>
+          <span class="window-version">THE COMPUTER IS LISTENING</span>
+          <span class="window-buttons" aria-hidden="true">▴ &nbsp; ◼</span>
+        </header>
+        <div class="screen">
+          <div class="screen-heading">
+            <div class="brand-block">
+              <div class="eyebrow">A MOST MODERN MARVEL OF TECHNOLOGY</div>
+              <h1>DR. <span>SBAITSO</span><span class="trademark">™*</span></h1>
+              <p class="subtitle">YOUR PERSONAL COMPUTER PSYCHOLOGIST</p>
+            </div>
+            <div class="badge" aria-hidden="true"><span>100%</span><small>COMPUTER</small></div>
+          </div>
+          <div class="rule" aria-hidden="true"></div>
+          <div class="main-area">
+            <aside class="doctor-panel" aria-label="Your computer doctor">
+              <div class="panel-label">THE DOCTOR IS IN</div>
+              <div class="portrait" aria-hidden="true">
+                <div class="portrait-inner">
+                  <div class="hair"></div><div class="face"><div class="glasses"><i></i><i></i></div><div class="nose"></div><div class="mouth" id="doctor-mouth"></div></div><div class="coat"><span></span></div>
+                </div>
+                <div class="portrait-caption">DR. SBAITSO</div>
+              </div>
+              <div class="doctor-meta"><span class="status-light" aria-hidden="true">■</span> <span id="doctor-status">AWAITING PATIENT</span></div>
+              <div class="credentials">CERTIFIED IN<br />COMPUTER SCIENCE*<br /><br /><span>*SELF-CERTIFIED</span></div>
+            </aside>
+            <section class="conversation-panel" aria-label="Conversation">
+              <div class="conversation-heading"><span>╞══ SESSION LOG ══</span><span>01</span></div>
+              <div id="terminal-log" class="terminal-log" role="log" aria-live="polite" aria-relevant="additions" aria-label="Conversation transcript"></div>
+              <form id="input-form" class="input-form" autocomplete="off">
+                <label for="user-input" class="prompt-symbol" aria-label="Your message">&gt;</label>
+                <input id="user-input" name="message" type="text" maxlength="300" autocomplete="off" spellcheck="false" placeholder="TYPE YOUR NAME..." aria-label="Your message" />
+                <button id="submit-button" type="submit">ENTER <span aria-hidden="true">↵</span></button>
+              </form>
+              <div class="input-hint"><span>TYPE A MESSAGE, THEN PRESS ENTER</span><span class="cursor-block" aria-hidden="true">■</span></div>
+            </section>
+          </div>
+          <div class="bottom-rule" aria-hidden="true"></div>
+          <nav class="toolbar" aria-label="Game controls">
+            <button id="sound-button" type="button" aria-pressed="true"><span class="key">F1</span> SOUND: ON</button>
+            <button id="replay-button" type="button"><span class="key">F2</span> REPLAY</button>
+            <button id="help-button" type="button"><span class="key">F3</span> HELP</button>
+            <button id="reset-button" type="button"><span class="key">F4</span> NEW SESSION</button>
+          </nav>
+          <footer class="screen-footer"><span id="status-text" role="status">READY.</span><span>FOR ENTERTAINMENT ONLY. NOT A REAL DOCTOR. · <a href="/licenses.html">SOURCE &amp; LICENSES</a></span></footer>
+        </div>
+      </section>
+      <div class="desktop-bottom"><span>© THE NOT-SO-DISTANT PAST</span><span>PLEASE REMAIN CALM.</span></div>
+    </main>
+    <noscript><div class="no-script">This computer doctor needs JavaScript to operate.</div></noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

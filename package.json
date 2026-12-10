@@ -1,0 +1,25 @@
+{
+  "name": "dr-sbaitso-browser",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm run prepare && vite --host 0.0.0.0",
+    "build": "npm run prepare && tsc --noEmit && vite build",
+    "test": "vitest run --dir src",
+    "prepare": "node scripts/prepare.mjs"
+  },
+  "dependencies": {
+    "@spelling-creator/spellophone": "^0.2.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^5.1.2"
+  },
+  "license": "GPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gnufred/dr-sbaitso.git"
+  }
+}
