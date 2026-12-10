@@ -2,7 +2,7 @@
 
 A lovingly questionable computer psychologist in your browser. This unofficial, DOS-inspired comedy game pairs a deliberately shallow, rule-based conversation engine with a wonderfully crunchy synthetic voice.
 
-**[Play the live game](https://dr-sbaitso-doctor-is-in.gnufred50.chatgpt.site/)**
+**[Play the live game](https://gnufred.dev/dr-sbaitso/)**
 
 Tell the doctor what's on your mind, or bring up dial-up modems, DOS, old computers, programming, or classic games. He will offer an opinion. His qualifications have not been independently verified.
 
@@ -25,6 +25,16 @@ npm run build
 ```
 
 The production build is a static site in `dist/`. Serve that directory with any static web server; no backend or API keys are needed. The preparation step copies the speech data and source/license notices into `public/` before development or production builds.
+
+### GitHub Pages
+
+Pushes to `main` run the [GitHub Pages workflow](.github/workflows/pages.yml), which installs dependencies, tests, builds, and deploys the site. The workflow builds for the `/dr-sbaitso/` URL path. To reproduce that build locally, run:
+
+```bash
+npm run build -- --base=/dr-sbaitso/
+```
+
+If you host a fork under a different subpath, change the `--base` value in the workflow to match it. A normal `npm run build` remains suitable for hosting at a domain root.
 
 ## How to play
 
